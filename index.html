@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio singkat Ahmad Saiful Al Izahri">
+    <title>Portofolio Ahmad Saiful</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="#home">Ahmad Saiful</a>
+
+        <nav aria-label="Navigasi utama">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#bukutamu">Buku Tamu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Selamat Datang</h2>
+            <p>Halo, saya Ahmad Saiful Al Izahri. Saya senang berbagi momen, musik, dan pengalaman melalui website sederhana ini.</p>
+            <a href="#about">Lihat Selengkapnya</a>
+        </section>
+
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <div class="about-wrapper">
+                <p>
+                    Perkenalkan nama saya Ahmad Saiful Al Izahri, biasa dipanggil Pul-Pul. Saya berumur 19 tahun dan merupakan anak pertama dari dua bersaudara. Saya memiliki adik perempuan, tinggal di Jalan Jalur Dua Kebon 04, Kelurahan Kota Alam. Hobi saya adalah mendengarkan musik, berolahraga, dan bermain game. Salam kenal ya.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <h3>01</h3>
+                        <p>Musik menjadi bagian dari keseharian saya.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <h3>02</h3>
+                        <p>Saya suka menyalurkan energi lewat olahraga dan game.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profile">
+            <h2>Profil</h2>
+            <div class="profile-card">
+                <img src="asset/selfie.jpeg" alt="Foto profil Ahmad Saiful">
+                <div class="profile-info">
+                    <h3>Ahmad Saiful Al Izahri</h3>
+                    <p>Mahasiswa / Kreator konten sederhana</p>
+                    <p>Senang berbagi cerita, musik, dan momen lewat karya yang sederhana namun bermakna.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2>Galeri</h2>
+            <ul class="gallery-grid">
+                <li class="foto-card">
+                    <img src="asset/pul pul.jpeg" alt="Foto Ahmad Saiful saat santai">
+                </li>
+                <li class="foto-card">
+                    <img src="asset/ipul2.jpg" alt="Foto Ahmad Saiful kedua">
+                </li>
+                <li class="foto-card">
+                    <img src="asset/ipul.jpg" alt="Foto Ahmad Saiful ketiga">
+                </li>
+                <li class="foto-card">
+                    <img src="asset/ipul3.jpg" alt="Foto Ahmad Saiful keempat">
+                </li>
+            </ul>
+        </section>
+
+        <section id="video">
+            <h2>Video Favorit</h2>
+            <div class="video-grid">
+                <article class="video-card">
+                    <h3>Vidio momen lucu</h3>
+                    <video controls preload="metadata">
+                        <source src="asset/vidio (1).mp4" type="video/mp4">
+                    </video>
+                </article>
+
+                <article class="video-card">
+                    <h3>Main gitar</h3>
+                    <video controls preload="metadata">
+                        <source src="asset/vidio (2).mp4" type="video/mp4">
+                    </video>
+                </article>
+
+                <article class="video-card">
+                    <h3>Nyanyi cover "Ini Abadi" dengan piano</h3>
+                    <video controls preload="metadata">
+                        <source src="asset/vidio (3).mp4" type="video/mp4">
+                    </video>
+                </article>
+            </div>
+        </section>
+
+        <section id="bukutamu">
+            <h2>Buku Tamu</h2>
+            <form class="guestbook">
+                <div class="form-group">
+                    <label for="nama">Nama</label>
+                    <input id="nama" type="text" name="nama" placeholder="Nama Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="umur">Umur</label>
+                    <input id="umur" type="number" name="umur" placeholder="Umur Anda" min="1" max="100">
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat</label>
+                    <textarea id="alamat" name="alamat" placeholder="Alamat Anda" rows="3"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" placeholder="Pesan Anda" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Website Ahmad Saiful Al Izahri</p>
+    </footer>
+</body>
+</html>
